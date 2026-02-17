@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground">
+
+    <!-- ================= TOOLBAR ================= -->
+    <com.google.android.material.appbar.MaterialToolbar
+        style="@style/Widget.DocNest.Toolbar"
+        android:id="@+id/toolbarDetails"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/colorSurface"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationIconTint="@color/colorOnSurface"
+        app:title="Reminder Details"
+        app:titleCentered="true"
+        app:titleTextColor="@color/colorOnSurface"
+        app:menu="@menu/menu_edit"/>
+
+    <!-- ================= CONTENT ================= -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="56dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- ================= HEADER CARD ================= -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@color/blue_primary">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!-- TITLE + DAYS LEFT -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:id="@+id/tvReminderTitle"
+                            android:text="Monthly EMI"
+                            android:textColor="@color/white"
+                            android:textSize="14sp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+
+                        <Space
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"/>
+
+                        <TextView
+                            android:id="@+id/tvDaysLeft"
+                            android:text="5 days left"
+                            android:textSize="12sp"
+                            android:textColor="@color/white"
+                            android:paddingHorizontal="12dp"
+                            android:paddingVertical="4dp"
+                            android:background="@drawable/bg_chip_blue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+                    </LinearLayout>
+
+                    <!-- AMOUNT -->
+                    <TextView
+                        android:id="@+id/tvEmiAmount"
+                        android:layout_marginTop="8dp"
+                        android:text="₹13,325"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/white"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <!-- DUE DATE -->
+                    <LinearLayout
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:src="@drawable/ic_calendar"
+                            app:tint="@color/white"/>
+
+                        <TextView
+                            android:id="@+id/tvDueDateValue"
+                            android:layout_marginStart="8dp"
+                            android:text="Tomorrow, 10:00 AM"
+                            android:textSize="14sp"
+                            android:textColor="@color/white"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ================= ACTION BUTTONS ================= -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMarkDone"
+                android:layout_marginTop="24dp"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="Mark as Done"
+                app:icon="@drawable/ic_check"
+                style="@style/Widget.DocNest.Button.Filled"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDelete"
+                android:layout_marginTop="12dp"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="Delete Reminder"
+                android:textColor="@color/colorError"
+                app:icon="@drawable/ic_delete"
+                app:iconTint="@color/colorError"
+                app:strokeColor="@color/colorError"
+                style="@style/Widget.Button.Outlined"/>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

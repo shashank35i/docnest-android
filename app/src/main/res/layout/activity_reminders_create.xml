@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground">
+
+    <!-- Toolbar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        style="@style/Widget.DocNest.Toolbar"
+        android:id="@+id/toolbarCreate"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/colorSurface"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationIconTint="@color/colorOnSurface"
+        app:title="Create Reminder"
+        app:titleCentered="true"
+        app:titleTextColor="@color/colorOnSurface"/>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="56dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Reminder Title -->
+            <TextView
+                android:text="Reminder Title *"
+                android:textColor="@color/colorOnSurface"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.DocNest.Input.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etTitle"
+                    android:hint="e.g. Passport Renewal"
+                    android:inputType="textCapSentences"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Reminder Type -->
+            <TextView
+                android:layout_marginTop="20dp"
+                android:text="Reminder Type"
+                android:textColor="@color/colorOnSurface"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                app:singleSelection="true"
+                app:selectionRequired="true">
+
+                <com.google.android.material.chip.Chip
+                    android:text="Document Expiry"
+                    android:checked="true"
+                    style="@style/ChipSelected"/>
+
+                <com.google.android.material.chip.Chip
+                    android:text="EMI Payment"
+                    style="@style/ChipUnselected"/>
+
+                <com.google.android.material.chip.Chip
+                    android:text="Warranty"
+                    style="@style/ChipUnselected"/>
+
+                <com.google.android.material.chip.Chip
+                    android:text="Custom"
+                    style="@style/ChipUnselected"/>
+            </com.google.android.material.chip.ChipGroup>
+
+            <!-- Due Date -->
+            <TextView
+                android:layout_marginTop="20dp"
+                android:text="Due Date *"
+                android:textColor="@color/colorOnSurface"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.DocNest.Input.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                app:endIconMode="custom"
+                app:endIconDrawable="@drawable/ic_calendar">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etDate"
+                    android:hint="YYYY-MM-DD"
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Notify Me Before -->
+            <TextView
+                android:layout_marginTop="20dp"
+                android:text="Notify Me Before"
+                android:textColor="@color/colorOnSurface"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <com.google.android.material.chip.ChipGroup
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                app:singleSelection="true"
+                app:selectionRequired="true">
+
+                <com.google.android.material.chip.Chip
+                    android:text="1 day"
+                    style="@style/ChipUnselected"/>
+
+                <com.google.android.material.chip.Chip
+                    android:text="3 days"
+                    style="@style/ChipUnselected"/>
+
+                <com.google.android.material.chip.Chip
+                    android:text="7 days"
+                    android:checked="true"
+                    style="@style/ChipSelected"/>
+
+                <com.google.android.material.chip.Chip
+                    android:text="14 days"
+                    style="@style/ChipUnselected"/>
+
+                <com.google.android.material.chip.Chip
+                    android:text="30 days"
+                    style="@style/ChipUnselected"/>
+            </com.google.android.material.chip.ChipGroup>
+
+            <!-- Recurring Reminder -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_marginTop="20dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@color/colorSurface">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:text="Recurring Reminder"
+                            android:textColor="@color/colorOnSurface"
+                            android:textStyle="bold"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+
+                        <TextView
+                            android:text="Repeat this reminder periodically"
+                            android:textColor="@color/colorOnSurfaceVariant"
+                            android:textSize="13sp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+                    </LinearLayout>
+
+                    <com.google.android.material.switchmaterial.SwitchMaterial
+                        android:id="@+id/switchRecurring"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Create Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCreateReminder"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="32dp"
+                android:text="Create Reminder"
+                app:icon="@drawable/bell"
+                style="@style/Widget.DocNest.Button.Filled"/>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

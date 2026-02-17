@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground">
+
+    <!-- Toolbar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        style="@style/Widget.DocNest.Toolbar"
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:background="@color/colorSurface"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationIconTint="@color/colorOnSurface"
+        app:title="Active Share"
+        app:titleCentered="true"
+        app:titleTextColor="@color/colorOnSurface"
+        app:contentInsetStartWithNavigation="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="24dp">
+
+            <!-- TIMER -->
+            <FrameLayout
+                android:layout_width="220dp"
+                android:layout_height="220dp">
+
+                <!-- Circular Ring -->
+                <com.google.android.material.progressindicator.CircularProgressIndicator
+                    android:id="@+id/circularTimer"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:indeterminate="false"
+                    android:max="3600"
+                    app:indicatorSize="220dp"
+                    app:trackThickness="8dp"
+                    app:trackCornerRadius="12dp"
+                    app:indicatorColor="@color/blue_primary"
+                    app:trackColor="#E5E7EB"
+                    app:indicatorInset="0dp"/>
+
+                <!-- CENTER CONTENT -->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:id="@+id/ivClock"
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:src="@drawable/clock"
+                        app:tint="@color/blue_primary"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toTopOf="@id/tvTimer"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"/>
+
+                    <TextView
+                        android:id="@+id/tvTimer"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="01:00:00"
+                        android:textSize="26sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorOnSurface"
+                        app:layout_constraintTop_toBottomOf="@id/ivClock"
+                        app:layout_constraintBottom_toTopOf="@id/tvRemaining"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"/>
+
+                    <TextView
+                        android:id="@+id/tvRemaining"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Remaining"
+                        android:textSize="13sp"
+                        android:textColor="@color/colorOnSurfaceVariant"
+                        app:layout_constraintTop_toBottomOf="@id/tvTimer"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"/>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </FrameLayout>
+
+            <!-- FILE INFO -->
+            <TextView
+                android:layout_marginTop="24dp"
+                android:text="Passport.pdf"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/colorOnSurface"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:layout_marginTop="6dp"
+                android:text="Shared with 1 recipient via Link"
+                android:textSize="14sp"
+                android:textColor="@color/colorOnSurfaceVariant"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- SECURITY CARD -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="@color/colorSurface">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:text="Security Active"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:textColor="@color/colorOnSurface"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:layout_marginTop="8dp"
+                        android:text="• Password Protected"
+                        android:textSize="14sp"
+                        android:textColor="@color/colorOnSurfaceVariant"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:text="• Screenshots Blocked"
+                        android:textSize="14sp"
+                        android:textColor="@color/colorOnSurfaceVariant"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:text="• Auto-expiry enabled"
+                        android:textSize="14sp"
+                        android:textColor="@color/colorOnSurfaceVariant"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- REVOKE BUTTON -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRevoke"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="32dp"
+                android:text="Revoke Access Now"
+                android:textAllCaps="false"
+                android:textColor="@color/colorError"
+                app:cornerRadius="14dp"
+                app:strokeColor="@color/colorError"
+                app:strokeWidth="1.5dp"
+                app:icon="@drawable/ic_close"
+                style="@style/Widget.DocNest.Button.Outlined"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

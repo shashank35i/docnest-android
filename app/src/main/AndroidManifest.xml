@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+
+    <!-- Bluetooth legacy (Android <= 11) -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30" />
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_ADMIN"
+        android:maxSdkVersion="30" />
+
+    <!-- Android 12+ Nearby Connections -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+
+    <!-- Android 13+ (helps Nearby Wi-Fi discovery) -->
+    <uses-permission
+        android:name="android.permission.NEARBY_WIFI_DEVICES"
+        android:usesPermissionFlags="neverForLocation" />
+
+    <!-- Fallback (some OEMs still gate discovery; also required on Android <= 11) -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-feature
+        android:name="android.hardware.fingerprint"
+        android:required="false" />
+
+    <application
+        android:enableOnBackInvokedCallback="true"
+        android:name=".DocNestApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.DocNest"
+        tools:targetApi="31">
+
+        <receiver
+            android:name="com.docnest.app.RemindersScheduler$ReminderReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name="com.docnest.app.RemindersScheduler$BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.DocNest.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".AppLockActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.DocNest.AppLock" />
+
+        <activity
+            android:name=".OnboardingActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.DocNest.Splash" />
+        <activity android:name=".MainActivity" android:screenOrientation="portrait" />
+        <activity android:name=".SecurityPinActivity" />
+
+        <activity android:name=".ReceiveSharePreviewActivity" />
+        <activity android:name=".ScanShareQrActivity" />
+
+        <activity android:name=".AddDocumentActivity" android:screenOrientation="portrait" />
+        <activity android:name=".CategoriesActivity" android:screenOrientation="portrait" />
+        <activity android:name=".DocumentsCategoryActivity" android:screenOrientation="portrait" />
+        <activity android:name=".EditDocumentActivity" android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".VaultUnlockActivity"
+            android:exported="false"
+            android:theme="@style/Theme.DocNest.Splash"
+            android:launchMode="singleTop" />
+
+        <activity
+            android:name=".DocumentsSecureViewActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.Scanner"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".SearchActivity" android:screenOrientation="portrait" />
+
+        <activity android:name=".OcrScanActivity" android:screenOrientation="portrait" />
+        <activity android:name=".OcrProcessingActivity" android:screenOrientation="portrait" />
+        <activity android:name=".OcrPreviewActivity" android:screenOrientation="portrait" />
+        <activity android:name=".OcrEditActivity" android:screenOrientation="portrait" />
+        <activity android:name=".OcrSuccessActivity" android:screenOrientation="portrait" />
+        <activity android:name=".OcrHistoryActivity" android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".ShareReceiverActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="docnest" android:host="share" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ShareDeepLinkActivity"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="docnest" android:host="share" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ReceivedFilesViewActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".ImportSharedFileActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".RemindersBillsActivity" android:screenOrientation="portrait" />
+        <activity android:name=".RemindersExpiringActivity" android:screenOrientation="portrait" />
+        <activity android:name=".RemindersHistoryActivity" android:screenOrientation="portrait" />
+        <activity android:name=".RemindersDetailsActivity" android:screenOrientation="portrait" />
+        <activity android:name=".RemindersSettingsActivity" android:screenOrientation="portrait" />
+
+        <activity android:name=".SecurityActivity" android:screenOrientation="portrait" />
+        <activity android:name=".SecurityPasswordActivity" android:screenOrientation="portrait" />
+        <activity android:name=".SecurityBiometricActivity" android:screenOrientation="portrait" />
+        <activity android:name=".SecurityScreenshotProtectionActivity" android:screenOrientation="portrait" />
+        <activity android:name=".SecurityEncryptionActivity" android:screenOrientation="portrait" />
+        <activity android:name=".SecurityAutoLockActivity" android:screenOrientation="portrait" />
+        <activity android:name=".SecurityLogActivity" android:screenOrientation="portrait" />
+
+        <activity android:name=".BackupActivity" android:screenOrientation="portrait" />
+        <activity android:name=".BackupSuccessActivity" android:screenOrientation="portrait" />
+        <activity android:name=".BackupFailedActivity" android:screenOrientation="portrait" />
+        <activity android:name=".BackupRestoreActivity" android:screenOrientation="portrait" />
+        <activity android:name=".BackupShareActivity" android:screenOrientation="portrait" />
+
+        <activity android:name=".DocumentsShareActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ShareDocumentActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ShareSetupActivity" android:screenOrientation="portrait" />
+        <activity android:name=".SharePasswordActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ShareSuccessActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ActiveShareActivity" android:screenOrientation="portrait" />
+        <activity android:name=".ShareExpiredActivity" android:screenOrientation="portrait" />
+        <activity android:name=".SetDurationActivity" android:screenOrientation="portrait" />
+
+        <activity android:name=".SettingsStorageActivity" android:screenOrientation="portrait" />
+        <activity android:name=".SettingsThemeActivity" android:screenOrientation="portrait" />
+        <activity android:name=".SettingsAboutActivity" android:screenOrientation="portrait" />
+        <activity android:name=".SharePermissionsActivity" android:screenOrientation="portrait" />
+
+    </application>
+
+</manifest>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+
+    <!-- Green circle -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="
+            M36,4
+            A32,32 0 1,1 4,36
+            A32,32 0 0,1 36,4
+            Z"/>
+
+    <!-- Check mark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M30,38
+            L24,32
+            L21,35
+            L30,44
+            L52,22
+            L49,19
+            Z"/>
+</vector>

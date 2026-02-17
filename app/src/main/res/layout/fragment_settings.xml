@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground">
+
+    <!-- TOOLBAR -->
+    <com.google.android.material.appbar.MaterialToolbar
+        app:navigationIconTint="@color/colorOnSurface"
+        style="@style/Widget.DocNest.Toolbar"
+        android:id="@+id/toolbarSettings"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/colorSurface"
+        android:elevation="0dp"
+        app:title="@string/title_settings"
+        app:titleTextColor="@color/colorOnSurface"/>
+
+    <!-- CONTENT -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="56dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- GENERAL -->
+            <TextView
+                android:text="@string/pref_category_general"
+                android:textSize="14sp"
+                android:textColor="@color/colorOnSurfaceVariant"
+                android:layout_marginBottom="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="1dp"
+                app:cardBackgroundColor="@color/colorSurface">
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <!-- ✅ THEME REMOVED -->
+                    <include
+                        android:id="@+id/containerSettingsNotifications"
+                        layout="@layout/item_settings_row"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- SECURITY -->
+            <TextView
+                android:text="@string/title_security_settings"
+                android:textSize="14sp"
+                android:textColor="@color/colorOnSurfaceVariant"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="1dp"
+                app:cardBackgroundColor="@color/colorSurface">
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <include
+                        android:id="@+id/containerSettingsSecurity"
+                        layout="@layout/item_settings_row"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- DATA & STORAGE -->
+            <TextView
+                android:text="@string/pref_title_storage"
+                android:textSize="14sp"
+                android:textColor="@color/colorOnSurfaceVariant"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="1dp"
+                app:cardBackgroundColor="@color/colorSurface">
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <include
+                        android:id="@+id/containerSettingsStorage"
+                        layout="@layout/item_settings_row_value"/>
+
+                    <View style="@style/Divider"/>
+
+                    <include
+                        android:id="@+id/containerSettingsBackup"
+                        layout="@layout/item_settings_row"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ABOUT -->
+            <TextView
+                android:text="@string/pref_title_about"
+                android:textSize="14sp"
+                android:textColor="@color/colorOnSurfaceVariant"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="1dp"
+                app:cardBackgroundColor="@color/colorSurface">
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <include
+                        android:id="@+id/containerSettingsAbout"
+                        layout="@layout/item_settings_row_value"/>
+
+                    <View style="@style/Divider"/>
+
+                    <include
+                        android:id="@+id/containerSettingsPrivacy"
+                        layout="@layout/item_settings_row"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- LOCK VAULT -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLockVault"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="32dp"
+                android:text="@string/lock_docnest"
+                android:textAllCaps="false"
+                android:textColor="@color/colorError"
+                app:strokeColor="@color/colorError"
+                app:strokeWidth="1dp"
+                app:cornerRadius="16dp"
+                app:backgroundTint="@color/colorSurface"/>
+
+            <!-- FOOTER -->
+            <TextView
+                android:text="v1.0.0"
+                android:textSize="12sp"
+                android:textColor="@color/text_hint"
+                android:gravity="center"
+                android:layout_marginTop="24dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,23 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Background circle -->
+    <item>
+        <shape android:shape="oval">
+            <size android:width="220dp" android:height="220dp"/>
+            <stroke
+                android:width="8dp"
+                android:color="#E5E7EB"/>
+        </shape>
+    </item>
+
+    <!-- Progress -->
+    <item android:id="@android:id/progress">
+        <shape android:shape="oval">
+            <size android:width="220dp" android:height="220dp"/>
+            <stroke
+                android:width="8dp"
+                android:color="@color/blue_primary"/>
+        </shape>
+    </item>
+
+</layer-list>

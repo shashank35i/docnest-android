@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="40dp"
+    android:layout_margin="6dp"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_chip_unselected">
+
+    <ImageView
+        android:id="@+id/ivChipIcon"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:src="@drawable/ic_folder"
+        android:tint="@color/colorOnSurfaceVariant"/>
+
+    <TextView
+        android:id="@+id/tvChipLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:text="Chip"
+        android:textSize="13sp"
+        android:textColor="@color/colorOnSurfaceVariant"
+        android:textStyle="bold"/>
+</LinearLayout>

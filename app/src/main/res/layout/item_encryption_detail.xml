@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp">
+
+    <!-- Left Icon -->
+    <ImageView
+        android:id="@+id/ivEncryptionIcon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginEnd="16dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_lock"
+        app:tint="@color/blue_primary" />
+
+    <!-- Label -->
+    <TextView
+        android:id="@+id/tvEncryptionLabel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Algorithm"
+        android:textSize="14sp"
+        android:textColor="@color/colorOnSurfaceVariant"
+        android:includeFontPadding="false"
+        android:maxLines="1" />
+
+    <!-- Value -->
+    <TextView
+        android:id="@+id/tvEncryptionValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AES-256-GCM"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/color_success"
+        android:includeFontPadding="false"
+        android:maxLines="1" />
+
+</LinearLayout>

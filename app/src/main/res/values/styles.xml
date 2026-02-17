@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ================================================= -->
+    <!-- ================ BASE APP THEME ================= -->
+    <!-- ================================================= -->
+    <!-- styles.xml -->
+    <style name="KeypadPillShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">22dp</item>
+    </style>
+    <style name="KeypadPillButton" parent="Widget.Material3.Button">
+        <!-- layout -->
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">58dp</item>
+        <item name="android:layout_margin">10dp</item>
+
+        <!-- text -->
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/unlock_key_text</item>
+
+        <!-- pill corners (ensures ripple clips perfectly) -->
+        <item name="shapeAppearanceOverlay">@style/KeypadPillShape</item>
+
+        <!-- background + ripple -->
+        <item name="backgroundTint">@color/unlock_key_bg</item>
+        <item name="rippleColor">@color/unlock_key_ripple</item>
+
+        <!-- premium motion -->
+        <item name="android:stateListAnimator">@animator/keypad_press_elevate</item>
+        <item name="android:animateLayoutChanges">false</item>
+
+        <!-- remove insets (tight like big apps) -->
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+
+        <!-- touch + accessibility -->
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+
+        <!-- reduce ugly dim on disable (looks premium) -->
+        <item name="android:alpha">1.0</item>
+    </style>
+    <style name="WindowAnimation.DocNest">
+        <item name="android:activityOpenEnterAnimation">@anim/sv_activity_open_enter</item>
+        <item name="android:activityOpenExitAnimation">@anim/sv_activity_open_exit</item>
+        <item name="android:activityCloseEnterAnimation">@anim/sv_activity_close_enter</item>
+        <item name="android:activityCloseExitAnimation">@anim/sv_activity_close_exit</item>
+
+        <item name="android:taskOpenEnterAnimation">@anim/sv_activity_open_enter</item>
+        <item name="android:taskOpenExitAnimation">@anim/sv_activity_open_exit</item>
+        <item name="android:taskCloseEnterAnimation">@anim/sv_activity_close_enter</item>
+        <item name="android:taskCloseExitAnimation">@anim/sv_activity_close_exit</item>
+    </style>
+    <style name="UpcomingBillsChip" parent="Widget.Material3.Chip.Filter">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">40dp</item>
+
+        <item name="chipMinHeight">40dp</item>
+        <item name="chipCornerRadius">12dp</item>
+
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeColor">@color/colorOutline</item>
+
+        <item name="chipBackgroundColor">@color/colorSurface</item>
+        <item name="android:textColor">@color/colorOnSurface</item>
+
+        <item name="checkedIconVisible">false</item>
+        <item name="android:gravity">center</item>
+
+        <item name="chipStartPadding">14dp</item>
+        <item name="chipEndPadding">14dp</item>
+    </style>
+
+
+
+    <style name="WindowAnimation" parent="WindowAnimation.DocNest" />
+
+    <style name="Theme.DocNest.AppLock" parent="Theme.DocNest">
+        <item name="android:windowAnimationStyle">@style/WindowAnimation.DocNest</item>
+    </style>
+    <!-- res/values/themes.xml -->
+    <style name="Theme.Scanner" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- BLACK status bar -->
+        <item name="android:statusBarColor">@android:color/black</item>
+
+        <!-- WHITE status bar icons -->
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Optional (keeps nav bar black too) -->
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+
+    <style name="KeypadIconPillButton" parent="Widget.Material3.Button">
+        <!-- layout -->
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">58dp</item>
+        <item name="android:layout_margin">10dp</item>
+
+        <!-- pill corners -->
+        <item name="shapeAppearanceOverlay">@style/KeypadPillShape</item>
+
+        <!-- background + ripple -->
+        <item name="backgroundTint">@color/unlock_key_icon_bg</item>
+        <item name="rippleColor">@color/unlock_key_icon_ripple</item>
+
+        <!-- icon -->
+        <item name="iconTint">@color/unlock_icon</item>
+        <item name="android:textColor">@android:color/transparent</item>
+
+        <!-- premium motion -->
+        <item name="android:stateListAnimator">@animator/keypad_press_elevate</item>
+
+        <!-- remove insets -->
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+
+        <!-- touch -->
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+
+        <!-- flat base (lift comes from translationZ animator) -->
+        <item name="elevation">0dp</item>
+    </style>
+
+
+
+    <style name="ChipFilterPremium" parent="Widget.Material3.Chip.Filter">
+        <item name="chipCornerRadius">18dp</item>
+        <item name="chipMinHeight">36dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeColor">@color/colorOutline</item>
+
+        <item name="chipBackgroundColor">@color/colorSurface</item>
+        <item name="android:textColor">@color/colorOnSurface</item>
+
+        <item name="checkedIconVisible">false</item>
+        <item name="rippleColor">@color/colorSurfaceVariant</item>
+    </style>
+
+
+    <style name="ChipFilter" parent="Widget.Material3.Chip.Filter">
+        <item name="android:layout_marginEnd">6dp</item>
+        <item name="chipCornerRadius">18dp</item>
+        <item name="chipMinHeight">36dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeColor">@color/colorOutline</item>
+
+        <item name="chipBackgroundColor">@color/colorSurface</item>
+        <item name="android:textColor">@color/colorOnSurface</item>
+
+        <!-- Selected state -->
+        <item name="checkedIconVisible">false</item>
+        <item name="rippleColor">@color/colorSurfaceVariant</item>
+    </style>
+
+
+
+
+    <!-- ================= HOME THEME ================= -->
+    <style name="Theme.DocNest.Home" parent="Theme.DocNest">
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- ================================================= -->
+    <!-- ================= TOOLBAR ====================== -->
+    <!-- ================================================= -->
+    <style name="Widget.DocNest.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:elevation">0dp</item>
+        <item name="titleTextColor">@color/colorOnSurface</item>
+        <item name="navigationIconTint">@color/colorOnSurface</item>
+        <item name="itemIconTint">@color/colorOnSurface</item>
+    </style>
+
+    <!-- ================================================= -->
+    <!-- ================= CARD ========================= -->
+    <!-- ================================================= -->
+    <style name="Widget.DocNest.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">1dp</item>
+        <item name="cardBackgroundColor">@color/colorSurface</item>
+    </style>
+    <style name="Theme.DocNest" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/WindowAnimation.DocNest</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:fontFamily">sans-serif</item>
+
+        <!-- COMPONENT DEFAULTS -->
+        <item name="materialCardViewStyle">@style/Widget.DocNest.Card</item>
+        <item name="materialButtonStyle">@style/Widget.DocNest.Button.Filled</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.DocNest.Button.Outlined</item>
+        <item name="textInputOutlinedStyle">@style/Widget.DocNest.Input.Outlined</item>
+
+        <!-- MATERIAL 3 COLORS -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorPrimaryContainer">@color/colorPrimaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/colorOnPrimaryContainer</item>
+
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="colorSecondaryContainer">@color/colorSecondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/colorOnSecondaryContainer</item>
+
+        <item name="colorTertiary">@color/colorTertiary</item>
+        <item name="colorOnTertiary">@color/colorOnTertiary</item>
+
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="colorSurfaceVariant">@color/colorSurfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/colorOnSurfaceVariant</item>
+
+        <item name="colorOnBackground">@color/colorOnBackground</item>
+        <item name="colorOutline">@color/colorOutline</item>
+
+        <!-- BACKGROUND -->
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+
+        <!-- SYSTEM BARS -->
+        <item name="android:statusBarColor">@color/colorBackground</item>
+        <item name="android:navigationBarColor">@color/colorBackground</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.DocNest.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_splash_window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@style/WindowAnimation.DocNest</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- ================================================= -->
+    <!-- ================= BUTTONS ====================== -->
+    <!-- ================================================= -->
+    <style name="Widget.DocNest.Button.Filled" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/colorPrimary</item>
+        <item name="android:textColor">@color/colorOnPrimary</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="iconPadding">8dp</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Widget.DocNest.Button.Outlined"
+        parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/colorPrimary</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="iconPadding">8dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Widget.DocNest.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="Widget.DocNest.Input.Outlined" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxBackgroundColor">@color/colorSurface</item>
+        <item name="boxStrokeColor">@color/colorOutline</item>
+        <item name="hintTextColor">@color/colorOnSurfaceVariant</item>
+    </style>
+
+    <!-- ================================================= -->
+    <!-- ================= TEXT ========================= -->
+    <!-- ================================================= -->
+    <style name="TextAppearance.DocNest.SectionHeader"
+        parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/colorOnSurface</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextAppearance.DocNest.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/colorOnSurface</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.DocNest.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="TextAppearance.DocNest.Label" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textColor">@color/colorOnSurface</item>
+    </style>
+
+    <!-- ================================================= -->
+    <!-- ================= CHIPS ======================== -->
+    <!-- ================================================= -->
+    <style name="Chip.DocNest.Selected"
+        parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/colorPrimary</item>
+        <item name="android:textColor">@color/colorOnPrimary</item>
+        <item name="chipCornerRadius">18dp</item>
+        <item name="chipStrokeWidth">0dp</item>
+    </style>
+
+    <style name="Chip.DocNest.Unselected"
+        parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/colorSurfaceVariant</item>
+        <item name="android:textColor">@color/colorOnSurfaceVariant</item>
+        <item name="chipCornerRadius">18dp</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeColor">@color/colorOutline</item>
+    </style>
+
+    <!-- ================================================= -->
+    <!-- ================= DIVIDER ====================== -->
+    <!-- ================================================= -->
+    <style name="Widget.DocNest.Divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:layout_marginStart">16dp</item>
+        <item name="android:layout_marginEnd">16dp</item>
+        <item name="android:background">@color/colorDivider</item>
+    </style>
+
+    <!-- ================================================= -->
+    <!-- =========== COMPATIBILITY ALIASES =============== -->
+    <!-- ================================================= -->
+
+    <!-- ================================================= -->
+    <!-- =========== LEGACY STYLE ALIASES ================= -->
+    <!-- ================================================= -->
+
+    <!-- Divider used in multiple layouts -->
+    <style name="Divider" parent="Widget.DocNest.Divider"/>
+
+    <!-- Old button style references -->
+    <style name="Widget.Button.Outlined" parent="Widget.DocNest.Button.Outlined"/>
+
+
+    <!-- Old chip style references -->
+    <style name="ChipSelected" parent="Chip.DocNest.Selected"/>
+    <style name="ChipUnselected" parent="Chip.DocNest.Unselected"/>
+
+
+    <!-- OLD references still used in layouts -->
+    <style name="Widget.Button.Filled" parent="Widget.DocNest.Button.Filled"/>
+    <style name="Widget.DocNest" parent="Theme.DocNest"/>
+
+</resources>

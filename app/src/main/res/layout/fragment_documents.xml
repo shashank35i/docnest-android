@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootDocuments"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground">
+
+    <!-- ================= TOOLBAR ================= -->
+    <com.google.android.material.appbar.MaterialToolbar
+        app:navigationIconTint="@color/colorOnSurface"
+        style="@style/Widget.DocNest.Toolbar"
+        android:id="@+id/toolbarDocuments"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:background="@color/colorSurface"
+        app:title="@string/nav_documents"
+        app:titleTextColor="@color/colorOnSurface"
+        app:menu="@menu/menu_documents"
+        app:itemIconTint="@color/colorOnSurface"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- ================= CHIP SCROLL ================= -->
+    <HorizontalScrollView
+        android:id="@+id/chipScroll"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:scrollbars="none"
+        app:layout_constraintTop_toBottomOf="@id/toolbarDocuments"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingStart="16dp"
+            android:layout_marginTop="8dp"
+            android:paddingEnd="16dp"
+            app:singleSelection="true"
+            app:chipSpacing="10dp">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipAll"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                style="@style/Chip.DocNest.Unselected"
+                android:text="All"
+                android:checked="true"
+                app:checkedIconVisible="false"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipId"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                style="@style/Chip.DocNest.Unselected"
+                android:text="ID Cards"
+                app:checkedIconVisible="false"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipCert"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                style="@style/Chip.DocNest.Unselected"
+                android:text="Certificates"
+                app:checkedIconVisible="false"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipBills"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                style="@style/Chip.DocNest.Unselected"
+                android:text="Bills"
+                app:checkedIconVisible="false"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipFiles"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                style="@style/Chip.DocNest.Unselected"
+                android:text="Files"
+                app:checkedIconVisible="false"/>
+        </com.google.android.material.chip.ChipGroup>
+    </HorizontalScrollView>
+
+    <!-- ================= DOCS LIST/GRID ================= -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvDocs"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:padding="16dp"
+        android:clipToPadding="false"
+        app:layout_constraintTop_toBottomOf="@id/chipScroll"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- ================= FAB ================= -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddDoc"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_margin="20dp"
+        android:src="@drawable/ic_add"
+        app:tint="@color/white"
+        android:backgroundTint="@color/colorPrimary"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

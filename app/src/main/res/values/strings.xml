@@ -1,0 +1,436 @@
+<resources>
+    <string name="app_name">DocNest</string>
+    <string name="unlock_title">Unlock DocNest</string>
+    <string name="welcome_to_app">Welcome to DocNest</string>
+    <string name="quick_actions_subtitle">Receive or add a new document</string>
+    <string name="lock_docnest">Lock DocNest</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_documents">Documents</string>
+    <string name="nav_reminders">Reminders</string>
+    <string name="nav_settings">Settings</string>
+    <string name="reminder_history">Reminder History</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_save">Save</string>
+    <string name="ready_to_share_title">Ready to Share</string>
+
+    <!-- Subtitle variants -->
+    <string name="ready_to_share_subtitle_never">Your document is encrypted and ready.\nThe link will not expire.</string>
+    <string name="ready_to_share_subtitle_expires">Your document is encrypted and ready.\nThe link will expire in %1$s.</string>
+
+    <string name="share_link">Share Link</string>
+    <string name="done">Done</string>
+
+    <string name="link_copied_toast">Link copied</string>
+    <string name="share_link_via">Share link via</string>
+
+    <string name="file_not_available">File not available</string>
+
+    <!-- QR dialog -->
+    <string name="scan_qr_title">Scan QR to Share</string>
+    <string name="scan_qr_desc">Scan this QR code to copy the share code. You can also send the file via Bluetooth.</string>
+    <string name="send_bluetooth">Send via Bluetooth</string>
+    <string name="share_code_text">Share code (text)</string>
+    <string name="close">Close</string>
+    <string name="qr_failed">QR generation failed</string>
+
+    <!-- Placeholder for XML preview only -->
+    <string name="share_code_placeholder">DNBT://...</string>
+
+    <!-- duration words -->
+    <string name="one_hour">1 hour</string>
+
+    <plurals name="minutes_count">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+
+    <plurals name="hours_count">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+
+    <plurals name="days_count">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+
+    <string name="btn_save_changes">Save Changes</string>
+    <string name="btn_go_back">Go Back</string>
+    <string name="btn_done">Done</string>
+    <string name="btn_edit_top">Edit</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_go_to_home">Go to Home</string>
+    <string name="secure_vault">DocNest</string>
+    <string name="enter_pin_to_unlock">Enter your PIN to unlock</string>
+    <string name="enter_pin">Enter PIN</string>
+    <string name="footer_encrypted">Your documents are encrypted and secure</string>
+    <string name="splash_title">DocNest</string>
+    <string name="splash_subtitle">Scan, secure, and share your important documents.</string>
+    <string name="cd_secure_icon">Secure icon</string>
+    <string name="cd_biometric">Biometric</string>
+    <string name="cd_backspace">Backspace</string>
+
+    <string name="title_home_secured">All documents secured</string>
+    <string name="subtitle_home_encryption">AES-256 encryption active</string>
+
+    <string name="title_add_document">Add Document</string>
+    <string name="title_edit_document">Edit Document</string>
+    <string name="label_document_name">Document Name</string>
+    <string name="label_doc_name">Document Name</string>
+    <string name="label_category">Category</string>
+    <string name="label_expiry_date">Expiry Date</string>
+    <string name="label_notes">Notes</string>
+    <string name="hint_notes">Add notes...</string>
+    <string name="btn_save_document">Save Document</string>
+    <string name="btn_view_document">View Document</string>
+    <string name="title_document_saved">Document Saved!</string>
+    <string name="subtitle_document_saved">Secured with AES-256</string>
+
+    <string name="title_categories">Categories</string>
+    <string name="cat_id_cards">ID Cards</string>
+    <string name="cat_certificates">Certificates</string>
+    <string name="cat_bills">Bills</string>
+    <string name="cat_finance">Finance</string>
+    <string name="cat_other">Other</string>
+    <string name="cat_personal">Personal</string>
+    <string name="cat_work">Work</string>
+    <string name="cat_medical">Medical</string>
+    <string name="cat_education">Education</string>
+    <string name="cat_legal">Legal</string>
+    <string name="hint_search">Search documents...</string>
+    <string name="text_no_results">No results found</string>
+
+    <string name="share_document_title">Share Document</string>
+    <string name="title_share_document">Share Document</string>
+    <string name="title_secure_sharing">Secure Offline Sharing</string>
+    <string name="desc_secure_sharing">All sharing methods work offline and keep your data encrypted</string>
+    <string name="secure_sharing_title">Secure Sharing</string>
+    <string name="secure_sharing_desc">Share files safely with end-to-end encryption.</string>
+    <string name="label_choose_method">Choose sharing method</string>
+    <string name="badge_recommended">Recommended</string>
+
+    <string name="share_timed_title">Timed Access Share</string>
+    <string name="share_timed_desc">Share with auto-expiry timer</string>
+    <string name="share_qr_title">QR Code</string>
+    <string name="share_qr_desc">Generate scannable QR code</string>
+    <string name="share_usb_title">USB / File Export</string>
+    <string name="share_usb_desc">Export encrypted file to storage</string>
+    <string name="share_wifi_title">Wi-Fi Direct</string>
+    <string name="share_wifi_desc">Share directly to nearby device</string>
+
+    <string name="title_share_duration">Share Duration</string>
+    <string name="subtitle_share_duration">Choose how long the link remains active.</string>
+    <string name="duration_1_hour">1 Hour</string>
+    <string name="duration_1_day">1 Day</string>
+    <string name="duration_1_week">1 Week</string>
+    <string name="duration_never">Never (No Expiry)</string>
+    <string name="timer_title">Share Duration</string>
+    <string name="timer_subtitle">Choose duration</string>
+    <string name="btn_create_link">Create Link</string>
+    <string name="success_title">Link Ready to Share</string>
+    <string name="success_subtitle">This link will expire in 1 Week.</string>
+    <string name="dummy_link">https://docnest.app/share/xKj89Lp2</string>
+    <string name="link_expired_title">Link Expired</string>
+    <string name="link_expired_desc">This sharing link has expired.</string>
+    <string name="action_share">Share</string>
+    <string name="action_copy">Copy Link</string>
+    <string name="action_done">Done</string>
+    <string name="action_cancel">Cancel</string>
+
+
+    <string name="security_options_header">Security Options</string>
+    <string name="option_set_expiry">Set Expiry</string>
+    <string name="val_1_day">1 Day</string>
+    <string name="option_password_protection">Password Protection</string>
+    <string name="val_not_set">Not Set</string>
+    <string name="password_protected_title">Password Protected</string>
+    <string name="password_protected_desc">Enter password to view.</string>
+    <string name="hint_enter_password">Enter Password</string>
+    <string name="btn_unlock_document">Unlock Document</string>
+
+
+    <string name="share_document">Share Document</string>
+    <string name="secure_offline_sharing">Secure Offline Sharing</string>
+    <string name="sharing_methods_offline">All sharing works offline and keeps your data encrypted</string>
+    <string name="choose_sharing_method">Choose sharing method</string>
+
+    <string name="timed_access_share">Timed\nAccess\nShare</string>
+    <string name="recommended">Recommended</string>
+    <string name="share_with_auto_expiry">Share with auto-expiry timer</string>
+
+    <string name="qr_code">QR Code</string>
+    <string name="scan_to_open_app">Scan to open DocNest</string>
+
+    <string name="ready_to_share">Ready to Share</string>
+    <string name="ready_qr_subtitle">Your document is encrypted.\nScan this QR on the other phone to open DocNest.</string>
+    <string name="ready_qr_timed_subtitle">Your document is encrypted.\nScan this QR on the other phone. Access will expire automatically.</string>
+
+    <string name="send_via_bluetooth">Send via Bluetooth</string>
+    <string name="send_file">Send file</string>
+    <string name="camera_required">Camera permission required</string>
+    <string name="share_invalid_qr">Invalid share QR</string>
+    <string name="share_scan_qr_first">Scan the share QR first</string>
+    <string name="import_success">Imported successfully</string>
+
+    <string name="no_file_to_share">No file to share</string>
+
+    <string name="ready_to_receive">Ready to Receive</string>
+    <string name="receiving_desc_default">Ask the sender to send the file via Bluetooth now.</string>
+    <string name="receiving_desc">DocNest opened for "%1$s".\nAsk the sender to send the file via Bluetooth now.</string>
+    <string name="open_bluetooth">Open Bluetooth</string>
+
+    <string name="invalid_qr">Invalid QR</string>
+    <string name="invalid_qr_desc">This QR is not a DocNest share.</string>
+    <string name="title_scanning_document">Scanning Document</string>
+    <string name="subtitle_analyzing_image">Analyzing image...</string>
+    <string name="label_progress">Progress</string>
+    <string name="step_detect_document">Detect document</string>
+    <string name="step_extract_text">Extract text</string>
+    <string name="step_identify_fields">Identify fields</string>
+    <string name="step_process_details">Process details</string>
+    <string name="title_position_bill">Position your bill within the frame</string>
+    <string name="subtitle_make_sure_text_visible">Make sure text is visible</string>
+    <string name="hint_tap_to_capture">Tap to capture</string>
+    <string name="btn_scan_another_bill">Scan Another Bill</string>
+    <string name="title_scan_history">Scan History</string>
+    <string name="title_extracted_details">Extracted Details</string>
+    <string name="status_success_extracted">Successfully extracted!</string>
+    <string name="desc_review_details">Review the details below</string>
+    <string name="section_extracted_info">Extracted Information</string>
+    <string name="section_emi_details">EMI Details Detected</string>
+
+    <string name="title_edit_details">Edit Details</string>
+    <string name="section_product_info">Product Information</string>
+    <string name="label_product_name">Product Name</string>
+    <string name="label_purchase_date">Purchase Date</string>
+    <string name="label_warranty">Warranty (months)</string>
+    <string name="label_price">Price (₹)</string>
+    <string name="label_seller">Seller / Store</string>
+    <string name="label_serial_number">Serial Number</string>
+    <string name="label_emi_purchase">EMI Purchase</string>
+    <string name="desc_emi_purchase">Enable if this is an EMI purchase</string>
+    <string name="label_emi_amount">EMI Amount (₹)</string>
+    <string name="label_total_months">Total Months</string>
+    <string name="label_monthly_emi">Monthly EMI</string>
+    <string name="label_remaining">Remaining</string>
+    <string name="btn_edit_details">Edit Details</string>
+
+    <string name="title_security_settings">Security Settings</string>
+    <string name="option_change_password">Change Master Password</string>
+    <string name="desc_change_password">Update your vault password</string>
+    <string name="option_biometric">Biometric Authentication</string>
+    <string name="desc_biometric">Use fingerprint to unlock</string>
+    <string name="status_enabled">Enabled</string>
+    <string name="option_screenshot">Screenshot Protection</string>
+    <string name="desc_screenshot">Prevent screen capture</string>
+    <string name="status_active">Active</string>
+    <string name="option_encryption">Encryption Status</string>
+    <string name="desc_encryption">View encryption details</string>
+    <string name="option_auto_lock">Auto-Lock</string>
+    <string name="desc_auto_lock">Configure timeout settings</string>
+    <string name="option_security_log">Security Log</string>
+    <string name="desc_security_log">View access history</string>
+    <string name="title_security_tip">Security Tip</string>
+    <string name="desc_security_tip">Set auto-lock to 1-5 minutes for best security.</string>
+
+    <string name="title_auto_lock_settings">Auto-Lock Settings</string>
+    <string name="label_enable_auto_lock">Enable Auto-Lock</string>
+    <string name="desc_enable_auto_lock">Automatically lock the app after inactivity</string>
+    <string name="header_lock_after">Lock After</string>
+    <string name="time_30_seconds">30 seconds</string>
+    <string name="time_1_minute">1 minute</string>
+    <string name="time_5_minutes">5 minutes</string>
+    <string name="time_15_minutes">15 minutes</string>
+    <string name="time_30_minutes">30 minutes</string>
+    <string name="time_never">Never</string>
+    <string name="label_lock_backgrounded">Lock When Backgrounded</string>
+    <string name="desc_lock_backgrounded">Immediately lock when app goes to background</string>
+
+    <string name="title_biometric_settings">Biometric Settings</string>
+    <string name="title_biometric_active">Biometric Active</string>
+    <string name="desc_biometric_active">Your fingerprint is registered</string>
+    <string name="label_enable_biometric">Enable Biometric</string>
+    <string name="desc_enable_biometric">Use fingerprint to authenticate</string>
+    <string name="header_use_biometric_for">Use Biometric For</string>
+    <string name="label_app_unlock">App Unlock</string>
+    <string name="desc_app_unlock">Use fingerprint to open the app</string>
+    <string name="label_confirm_actions">Confirm Sensitive Actions</string>
+    <string name="desc_confirm_actions">Require fingerprint for sharing</string>
+    <string name="title_secure_private">Secure &amp; Private</string>
+    <string name="desc_secure_private">Biometric data never leaves your device.</string>
+    <string name="btn_re_register">Re-register Fingerprint</string>
+
+    <string name="title_security_encryption">Security Encryption</string>
+    <string name="encryption_status_title">Current Encryption Status</string>
+    <string name="encryption_type_aes_256">AES-256</string>
+    <string name="encryption_status_desc">Your data is protected with military-grade encryption.</string>
+    <string name="btn_rotate_keys">Rotate Encryption Keys</string>
+    <string name="encryption_key_details_title">Encryption Key Details</string>
+    <string name="label_encryption_key">Encryption Key</string>
+    <string name="value_encryption_key">••••••••••••••••</string>
+    <string name="label_last_rotation">Last Rotation</string>
+    <string name="value_last_rotation">Jan 15, 2024</string>
+
+    <string name="title_security_log">Security Log</string>
+
+    <string name="title_security_password">Security Password</string>
+    <string name="password_header">Change Master Password</string>
+    <string name="hint_current_password">Current Password</string>
+    <string name="hint_new_password">New Password</string>
+    <string name="hint_confirm_password">Confirm New Password</string>
+    <string name="btn_save_password">Save New Password</string>
+    <string name="password_requirements_title">Password Requirements</string>
+    <string name="req_min_chars">At least 8 characters</string>
+    <string name="req_number">Includes a number</string>
+    <string name="req_symbol">Includes a symbol</string>
+    <string name="req_uppercase">Includes an uppercase letter</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_field_required">This field is required</string>
+
+    <string name="title_security_screenshot">Security Screenshot</string>
+    <string name="header_protection">Screen Capture Protection</string>
+    <string name="desc_protection">Prevents screenshots/recordings.</string>
+    <string name="label_block_screenshots">Block Screenshots</string>
+    <string name="desc_block_screenshots">Show black screen when captured</string>
+    <string name="label_notify_attempt">Notify on Attempt</string>
+    <string name="desc_notify_attempt">Get alerted when attempted</string>
+    <string name="note_text">Note: Rooted devices may bypass this.</string>
+
+    <string name="title_reminders">Reminders</string>
+    <string name="desc_no_reminders">No upcoming reminders.</string>
+    <string name="fab_add_reminder_content_desc">Create new reminder</string>
+    <string name="title_bills">Upcoming Bills</string>
+    <string name="label_total_due">Total Due this Month:</string>
+    <string name="dummy_total_amount">$450.00</string>
+    <string name="title_create_reminder">Create Reminder</string>
+    <string name="label_title">Title</string>
+    <string name="hint_title_example">e.g., Pay Electricity</string>
+    <string name="label_date">Date</string>
+    <string name="label_time">Time</string>
+    <string name="label_amount">Amount (Optional)</string>
+    <string name="chip_type_general">General</string>
+    <string name="chip_type_bill">Bill Payment</string>
+    <string name="btn_save_reminder">Save Reminder</string>
+    <string name="title_reminder_details">Reminder Details</string>
+    <string name="label_due_date">Due Date &amp; Time</string>
+    <string name="label_repeat">Repeat</string>
+    <string name="btn_mark_as_done">Mark as Done</string>
+    <string name="btn_delete_reminder">Delete</string>
+    <string name="title_reminders_expiring">Expiring Soon</string>
+    <string name="label_overdue">Overdue</string>
+    <string name="title_reminders_history">History</string>
+    <string name="label_completed_on">Completed on:</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_dismissed">Dismissed</string>
+    <string name="reminder_warranty_expiry">Reminder set for warranty expiry</string>
+
+    <string name="reminders_settings_title">Reminders Settings</string>
+    <string name="header_general">General</string>
+    <string name="header_sound_vibration">Sound &amp; Vibration</string>
+    <string name="header_timing">Timing</string>
+    <string name="title_enable_reminders">Allow Reminders</string>
+    <string name="desc_enable_reminders">Receive notifications</string>
+    <string name="title_notification_sound">Notification Sound</string>
+    <string name="desc_notification_sound">Default</string>
+    <string name="title_vibration">Vibration</string>
+    <string name="title_default_time">Default Reminder Time</string>
+    <string name="desc_default_time">9:00 AM</string>
+    <string name="title_snooze_duration">Snooze Duration</string>
+    <string name="desc_snooze_duration">10 minutes</string>
+
+    <string name="title_settings">Settings</string>
+    <string name="pref_category_general">General</string>
+    <string name="pref_title_storage">Storage</string>
+    <string name="pref_summary_storage">View space used and free</string>
+    <string name="pref_title_theme">Appearance</string>
+    <string name="pref_summary_theme">Light, Dark, or System default</string>
+    <string name="pref_category_info">Information</string>
+    <string name="pref_title_about">About</string>
+    <string name="pref_summary_about">Version info and licenses</string>
+
+    <string name="title_activity_storage">Storage</string>
+    <string name="storage_summary_title">Device Storage</string>
+    <string name="storage_used_label">Used</string>
+    <string name="storage_free_label">Free</string>
+    <string name="storage_dummy_used">64 GB</string>
+    <string name="storage_dummy_total">128 GB total</string>
+
+    <string name="title_activity_theme">Appearance</string>
+    <string name="theme_option_light">Light theme</string>
+    <string name="theme_option_dark">Dark theme</string>
+    <string name="theme_option_system">System default</string>
+
+    <string name="title_activity_about">About</string>
+    <string name="about_app_version_label">Version</string>
+    <string name="about_app_version_value">1.0.0 (Build 102)</string>
+    <string name="about_terms_label">Terms of Service</string>
+    <string name="about_privacy_label">Privacy Policy</string>
+
+    <string name="title_backup">Backup</string>
+    <string name="title_cloud_backup">Cloud Backup</string>
+    <string name="subtitle_cloud_backup">Securely store your documents</string>
+    <string name="title_last_backup">Last backup</string>
+    <string name="last_backup_date_placeholder">Today, 10:45 AM</string>
+    <string name="last_backup_size_placeholder">45.5 MB</string>
+    <string name="status_successful">Successful</string>
+    <string name="btn_backup_now">Back up Now</string>
+    <string name="title_creating_backup">Creating Backup</string>
+    <string name="subtitle_creating_backup">Please wait...</string>
+    <string name="progress_percentage_placeholder">45%</string>
+    <string name="progress_status_placeholder">Uploading files... (12/45)</string>
+    <string name="progress_size_placeholder">45.5 MB / 120 MB</string>
+    <string name="title_backup_failed">Backup Failed</string>
+    <string name="msg_backup_failed">Something went wrong.</string>
+    <string name="title_backup_restore">Backup &amp; Restore</string>
+    <string name="label_last_backup">Last Backup</string>
+    <string name="backup_date_placeholder">Today, 10:45 AM</string>
+    <string name="backup_size_placeholder">45.5 MB</string>
+    <string name="title_restore_data">Restore Data</string>
+    <string name="desc_restore_data">Restore data from latest backup.</string>
+    <string name="btn_restore_now">Restore Now</string>
+    <string name="title_share_backup">Share Backup</string>
+    <string name="title_share_backup_file">Share Backup File</string>
+    <string name="desc_share_backup_file">Securely share encrypted backup.</string>
+    <string name="filename_placeholder">backup_20240115.zip</string>
+    <string name="tag_encrypted">Encrypted</string>
+    <string name="btn_share_file">Share File</string>
+    <string name="title_restore_successful">Restore Successful!</string>
+    <string name="desc_restore_successful">Your data has been restored.</string>
+    <string name="label_items_restored">Items Restored:</string>
+    <string name="value_items_restored_placeholder">1,245</string>
+    <string name="label_time_taken">Time taken:</string>
+    <string name="value_time_taken_placeholder">2 mins 30 secs</string>
+    <string name="btn_view_log">View Log</string>
+    <!-- ================= ACCESSIBILITY ================= -->
+    <string name="cd_document_icon">Document icon</string>
+    <string name="cd_secure">Document secured</string>
+    <string name="cd_expired">Document expired</string>
+    <string name="cd_expiring">Document expiring soon</string>
+    <string name="cd_active">Document active</string>
+
+    <!-- ================= STATUS LABELS ================= -->
+    <string name="status_expired">Expired</string>
+    <string name="status_expiring">Expiring Soon</string>
+    <string name="welcome_back">Welcome back</string>
+    <string name="action_search">Search</string>
+    <string name="action_grid_view">Grid view</string>
+    <string name="btn_scan_bill">Scan Bill</string>
+    <string name="btn_add_document">Add Document</string>
+
+
+    <!-- ================= COMMON UI ================= -->
+    <string name="action_view_all">View All</string>
+    <string name="action_view">View</string>
+    <string name="label_added_on">Added</string>
+
+
+
+
+    <string name="step_detect_document_sub">Detecting document...</string>
+    <string name="step_extract_text_sub">Extracting text...</string>
+    <string name="step_identify_fields_sub">Identifying fields...</string>
+    <string name="step_process_details_sub">Processing details...</string>
+
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- used for camera capture cache -->
+
+    <cache-path
+        name="camera_cache"
+        path="camera/" />
+    <!-- ✅ expose ONLY internal saved docs folder -->
+    <files-path
+        name="secure_docs"
+        path="secure_docs/" />
+    <!-- (Optional) allow full cache/files if needed later -->
+    <cache-path name="cache" path="." />
+    <files-path name="files" path="." />
+    <files-path
+        name="received_docs"
+        path="received_docs/" />
+</paths>

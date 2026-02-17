@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground">
+
+    <!-- TOOLBAR -->
+    <com.google.android.material.appbar.MaterialToolbar
+        style="@style/Widget.DocNest.Toolbar"
+        android:id="@+id/toolbarStorage"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/colorSurface"
+        android:elevation="0dp"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationIconTint="@color/colorOnSurface"
+        app:title="Storage Usage"
+        app:titleCentered="true"
+        app:titleTextColor="@color/colorOnSurface"/>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="56dp"
+        android:fillViewport="true"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal">
+
+            <!-- ================= CIRCULAR STORAGE ================= -->
+            <!-- ✅ give a bit more space so ring never clips -->
+            <FrameLayout
+                android:layout_width="176dp"
+                android:layout_height="176dp"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <com.google.android.material.progressindicator.CircularProgressIndicator
+                    android:id="@+id/progressStorage"
+                    android:layout_width="176dp"
+                    android:layout_height="176dp"
+                    android:layout_gravity="center"
+                    android:indeterminate="false"
+                    android:progress="45"
+                    app:indicatorSize="160dp"
+                    app:indicatorInset="8dp"
+                    app:trackThickness="10dp"
+                    app:trackColor="#EEEEEE"
+                    app:indicatorColor="@color/blue_primary" />
+
+                <!-- ✅ overlay text EXACT center, no weird paddingRight -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvStorageUsed"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="45.2"
+                        android:textColor="@color/colorOnSurface"
+                        android:textSize="26sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvStorageUnit"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="MB Used"
+                        android:textColor="@color/colorOnSurfaceVariant"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tvStorageAvailable"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="of 1024 MB available"
+                android:textSize="13sp"
+                android:textColor="@color/colorOnSurfaceVariant"/>
+
+            <!-- ================= BREAKDOWN ================= -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:layout_marginBottom="12dp"
+                android:text="Breakdown"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/colorOnSurfaceVariant"/>
+
+            <!-- DOCUMENTS -->
+            <include
+                android:id="@+id/itemDocuments"
+                layout="@layout/item_storage_row"/>
+
+            <!-- IMAGES -->
+            <include
+                android:id="@+id/itemImages"
+                layout="@layout/item_storage_row"/>
+
+            <!-- OTHER -->
+            <include
+                android:id="@+id/itemOther"
+                layout="@layout/item_storage_row"/>
+
+            <!-- ================= CLEAR CACHE ================= -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnClearCache"
+                style="@style/Widget.Button.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="32dp"
+                android:text="Clear Cache"
+                android:textColor="@color/colorError"
+                app:icon="@drawable/ic_delete"
+                app:iconTint="@color/colorError"
+                app:strokeColor="@color/colorError"/>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

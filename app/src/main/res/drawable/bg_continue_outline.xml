@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#1A0B2A4A">
+
+    <item>
+        <shape android:shape="rectangle">
+            <!-- ✅ transparent fill (so it won't look white) -->
+            <solid android:color="@color/unlock_blue_top" />
+
+            <!-- ✅ visible outline -->
+            <stroke
+                android:width="2dp"
+                android:color="#0B2A4A" />
+
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+
+</ripple>

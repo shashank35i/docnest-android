@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- sparkle / wand-ish "other" icon -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#2563EB"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12,3l1.2,3.6L17,8l-3.8,1.4L12,13l-1.2,-3.6L7,8l3.8,-1.4L12,3z"/>
+
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#2563EB"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M6,14l0.8,2.4L9,17l-2.2,0.6L6,20l-0.8,-2.4L3,17l2.2,-0.6L6,14z"/>
+
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#2563EB"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M18,14l0.7,2.1L21,17l-2.3,0.9L18,20l-0.7,-2.1L15,17l2.3,-0.9L18,14z"/>
+</vector>

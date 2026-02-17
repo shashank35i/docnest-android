@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ================= MATERIAL 3 CORE ================= -->
+    <color name="colorPrimary">#1F6F8B</color>
+    <color name="colorPrimaryDark">#155066</color>
+    <color name="colorPrimaryContainer">#D6EEF7</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnPrimaryContainer">#123544</color>
+
+    <color name="colorSecondary">#E07A5F</color>
+    <color name="colorSecondaryContainer">#F6D8CF</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorOnSecondaryContainer">#4B2C22</color>
+
+    <color name="colorTertiary">#3D405B</color>
+    <color name="colorOnTertiary">#FFFFFF</color>
+
+    <color name="colorBackground">#F7F4EF</color>
+    <color name="colorOnBackground">#1F2937</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#1F2937</color>
+    <color name="colorSurfaceVariant">#EEE7DC</color>
+    <color name="colorOnSurfaceVariant">#5B6470</color>
+    <color name="colorOutline">#D4CEC4</color>
+
+    <!-- ================= LEGACY / ALIASES ================= -->
+    <color name="colorAccent">@color/colorSecondary</color>
+    <color name="colorAccentBlue">#3FA7D6</color>
+    <color name="blue_primary">@color/colorPrimary</color>
+    <color name="primary">@color/colorPrimary</color>
+    <color name="color_primary">@color/colorPrimary</color>
+
+    <color name="unlock_key_ripple">#1B2B34</color>
+
+    <!-- ================= ON PRIMARY ================= -->
+    <color name="text_on_primary">@color/colorOnPrimary</color>
+    <color name="status_blue">@color/colorPrimary</color>
+    <color name="card_bg">@color/colorSurface</color>
+    <color name="unlock_blue_top">#1F6F8B</color>
+    <color name="unlock_blue_bottom">#16596F</color>
+
+    <color name="unlock_subtitle">#D7ECF2</color>
+
+    <color name="unlock_card_bg">#2A7A8E</color>
+    <color name="unlock_icon_bg">#2F879C</color>
+
+    <color name="unlock_key_bg">#F6F1EA</color>
+    <color name="unlock_key_text">#1F2937</color>
+
+    <color name="unlock_key_icon_bg">#3B8AA2</color>
+    <color name="unlock_icon">#E9F4F7</color>
+
+    <color name="unlock_dot_empty">#9BC4D2</color>
+    <color name="unlock_dot_filled">@color/colorOnPrimary</color>
+
+    <color name="unlock_pin_title">#15313B</color>
+
+    <!-- ================= HOME / APP BACKGROUND ================= -->
+    <color name="bg_app">@color/colorBackground</color>
+    <color name="background_app">#F5F2EC</color>
+    <color name="bg_light">#FAF7F2</color>
+    <color name="colorBackgroundLight">@color/colorBackground</color>
+    <color name="windowBackground">@color/colorBackground</color>
+    <color name="settings_background">@color/colorBackground</color>
+
+    <!-- ================= SURFACE / CARD ================= -->
+    <color name="colorSurfaceLight">@color/colorSurface</color>
+    <color name="surfaceBackground">@color/colorSurface</color>
+    <color name="background_card">@color/colorSurface</color>
+    <color name="settings_surface">@color/colorSurface</color>
+    <color name="white">#FFFFFF</color>
+    <color name="colorWhite">#FFFFFF</color>
+
+    <!-- ================= TEXT ================= -->
+    <color name="colorTextPrimary">@color/colorOnSurface</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="textPrimary">#1F2937</color>
+    <color name="textColorPrimary">#1F2937</color>
+    <color name="settings_text_primary">#1F2937</color>
+
+    <color name="colorTextSecondary">#6B7280</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="textSecondary">#6B7280</color>
+    <color name="textColorSecondary">#6B7280</color>
+    <color name="settings_text_secondary">#6B7280</color>
+
+    <color name="colorTextTertiary">#9CA3AF</color>
+    <color name="colorTextHint">#9CA3AF</color>
+    <color name="text_hint">#9CA3AF</color>
+
+    <!-- ================= WHITE TEXT ================= -->
+    <color name="colorTextWhite">#FFFFFF</color>
+    <color name="white_text_primary">#FFFFFF</color>
+    <color name="white_70">#CCFFFFFF</color>
+    <color name="white_text_secondary">#B3FFFFFF</color>
+    <color name="white_text_hint">#80FFFFFF</color>
+
+    <!-- ================= STATUS COLORS ================= -->
+    <color name="green">#2F855A</color>
+    <color name="red">#DC2626</color>
+
+    <color name="colorSuccess">#2F855A</color>
+    <color name="color_success">#2F855A</color>
+    <color name="colorSuccessGreen">#22C55E</color>
+    <color name="green_success">#2F855A</color>
+
+    <color name="colorError">#DC2626</color>
+
+    <color name="colorWarning">#B45309</color>
+    <color name="color_warning">#B45309</color>
+    <color name="colorWarningOrange">#E07A5F</color>
+    <color name="colorWarningRed">#DC2626</color>
+
+    <color name="status_expired">@color/colorWarningRed</color>
+    <color name="status_expiring">@color/colorWarning</color>
+    <color name="status_active_green">@color/colorSuccess</color>
+
+    <!-- ================= ICON TINTS ================= -->
+    <color name="icon_blue">@color/colorPrimary</color>
+    <color name="icon_gray">#6B7280</color>
+    <color name="icon_green">@color/colorSuccess</color>
+    <color name="icon_secure">#2F855A</color>
+    <color name="icon_warning">@color/colorError</color>
+
+    <!-- ================= HOME HEADER ================= -->
+    <color name="home_header_start">#1F6F8B</color>
+    <color name="home_header_end">#2A9D8F</color>
+
+    <!-- ================= DIVIDER / STROKE ================= -->
+    <color name="colorDivider">#E5E1D8</color>
+    <color name="card_stroke">#E2DDD3</color>
+    <color name="card_dashed">#D4CEC4</color>
+
+    <!-- ================= BOTTOM NAV ================= -->
+    <color name="nav_selected">@color/colorPrimary</color>
+    <color name="nav_unselected">#9CA3AF</color>
+
+    <!-- ================= OVERLAY / DIM ================= -->
+    <color name="colorOverlayDim">#80000000</color>
+    <color name="colorBackgroundDim">#99000000</color>
+
+    <!-- ================= BUTTONS ================= -->
+    <color name="colorButtonBlue">@color/colorPrimary</color>
+    <color name="colorTintBlue">@color/colorPrimary</color>
+
+    <!-- ================= BOTTOM SHEET ================= -->
+    <color name="colorBottomSheetHandle">#C9C4B8</color>
+
+    <!-- ================= PROGRESS ================= -->
+    <color name="colorProgressIndicator">@color/colorPrimary</color>
+    <color name="colorProgressTrack">#E5E1D8</color>
+
+    <!-- ================= EXTRA UI BACKGROUNDS ================= -->
+    <color name="colorConfidenceBg">#E8F1F2</color>
+    <color name="colorDetailsBackgroundLight">#F2EFEA</color>
+    <color name="colorTipBackground">#FFF3D1</color>
+    <color name="colorEncryptedBg">#E6F4EA</color>
+    <color name="colorEmailBg">#E8F1F2</color>
+    <color name="colorOptionGrayBg">#ECE7E1</color>
+    <color name="colorInputBackground">#F2EEE7</color>
+
+    <!-- ================= FIXED MISSING COLORS ================= -->
+    <color name="status_green">#2F855A</color>
+    <color name="colorStatusGreen">#2F855A</color>
+    <color name="icon_green_secure">#2F855A</color>
+
+    <color name="text_primary_dark">#1F2937</color>
+    <color name="text_secondary_dark">#6B7280</color>
+    <color name="text_white_secondary">#B3FFFFFF</color>
+
+    <!-- ================= SHARE / BADGES ================= -->
+    <color name="badge_blue">@color/colorPrimary</color>
+
+    <!-- ================= SHARE ICON COLORS ================= -->
+    <color name="icon_teal_qr">#2A9D8F</color>
+    <color name="icon_orange_usb">@color/colorSecondary</color>
+    <color name="icon_green_wifi">#2F855A</color>
+
+    <!-- ================= CATEGORY CHIPS ================= -->
+    <color name="chip_bg">#E8F1F2</color>
+    <color name="chip_icon">@color/colorPrimary</color>
+    <color name="chip_text">#1F2937</color>
+
+    <!-- ================= EXTRA COLORS ================= -->
+    <color name="color_accent_cyan">#3FA7D6</color>
+    <color name="colorIconTint">#64748B</color>
+    <color name="colorBillDue">#D14343</color>
+
+    <!-- ================= ICON TINTS ================= -->
+    <color name="icon_tint_dark">#374151</color>
+
+    <!-- ================= ERROR / WARNING ================= -->
+    <color name="color_error">@color/colorError</color>
+    <color name="color_orange">@color/colorSecondary</color>
+
+    <!-- ================= CHIPS ================= -->
+    <color name="chip_stroke">@color/colorOutline</color>
+
+    <!-- Icon colors -->
+    <color name="icon_blue_timer">@color/colorPrimary</color>
+
+    <!-- OCR / Scan -->
+    <color name="colorTintOrange">@color/colorSecondary</color>
+    <color name="colorBlack">#000000</color>
+    <color name="black">#000000</color>
+    <color name="colorScanningOverlay">#66000000</color>
+
+</resources>

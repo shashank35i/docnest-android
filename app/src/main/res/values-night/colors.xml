@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MATERIAL 3 CORE (DARK) -->
+    <color name="colorPrimary">#64B6AC</color>
+    <color name="colorPrimaryDark">#4AA39A</color>
+    <color name="colorPrimaryContainer">#0E3B43</color>
+    <color name="colorOnPrimary">#0B1F23</color>
+    <color name="colorOnPrimaryContainer">#D7F2F0</color>
+
+    <color name="colorSecondary">#F4A261</color>
+    <color name="colorSecondaryContainer">#4A2C1F</color>
+    <color name="colorOnSecondary">#2B1A12</color>
+    <color name="colorOnSecondaryContainer">#F9E0D3</color>
+
+    <color name="colorTertiary">#B7B9D9</color>
+    <color name="colorOnTertiary">#1C1F2A</color>
+
+    <color name="colorBackground">#0F172A</color>
+    <color name="colorOnBackground">#E5E7EB</color>
+    <color name="colorSurface">#111827</color>
+    <color name="colorOnSurface">#E5E7EB</color>
+    <color name="colorSurfaceVariant">#1F2937</color>
+    <color name="colorOnSurfaceVariant">#C7CDD6</color>
+    <color name="colorOutline">#374151</color>
+
+    <!-- LEGACY / ALIASES -->
+    <color name="colorAccent">@color/colorSecondary</color>
+    <color name="blue_primary">@color/colorPrimary</color>
+    <color name="primary">@color/colorPrimary</color>
+    <color name="color_primary">@color/colorPrimary</color>
+
+    <!-- BACKGROUNDS -->
+    <color name="bg_app">@color/colorBackground</color>
+    <color name="background_app">@color/colorBackground</color>
+    <color name="bg_light">@color/colorSurface</color>
+    <color name="colorBackgroundLight">@color/colorBackground</color>
+    <color name="windowBackground">@color/colorBackground</color>
+    <color name="settings_background">@color/colorBackground</color>
+
+    <!-- SURFACE / CARD -->
+    <color name="colorSurfaceLight">@color/colorSurface</color>
+    <color name="surfaceBackground">@color/colorSurface</color>
+    <color name="background_card">@color/colorSurface</color>
+    <color name="settings_surface">@color/colorSurface</color>
+
+    <!-- TEXT -->
+    <color name="colorTextPrimary">@color/colorOnSurface</color>
+    <color name="text_primary">@color/colorOnSurface</color>
+    <color name="textPrimary">@color/colorOnSurface</color>
+    <color name="textColorPrimary">@color/colorOnSurface</color>
+    <color name="settings_text_primary">@color/colorOnSurface</color>
+
+    <color name="colorTextSecondary">#C7CDD6</color>
+    <color name="text_secondary">#C7CDD6</color>
+    <color name="textSecondary">#C7CDD6</color>
+    <color name="textColorSecondary">#C7CDD6</color>
+    <color name="settings_text_secondary">#C7CDD6</color>
+
+    <color name="colorTextTertiary">#9CA3AF</color>
+    <color name="colorTextHint">#9CA3AF</color>
+    <color name="text_hint">#9CA3AF</color>
+
+    <!-- DIVIDERS -->
+    <color name="colorDivider">#1F2937</color>
+    <color name="card_stroke">#223047</color>
+    <color name="card_dashed">#2B3A52</color>
+
+    <!-- NAV -->
+    <color name="nav_selected">@color/colorPrimary</color>
+    <color name="nav_unselected">#94A3B8</color>
+</resources>

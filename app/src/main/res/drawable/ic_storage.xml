@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Outer storage body -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="
+            M2,6
+            c0,-1.1 0.9,-2 2,-2
+            h16
+            c1.1,0 2,0.9 2,2
+            v12
+            c0,1.1 -0.9,2 -2,2
+            h-16
+            c-1.1,0 -2,-0.9 -2,-2
+            z"/>
+
+    <!-- Inner slot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M7,11
+            h10
+            v2
+            h-10
+            z"/>
+</vector>

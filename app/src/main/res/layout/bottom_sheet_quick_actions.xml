@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_bottom_sheet"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Quick Actions"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorOnSurface"
+        android:layout_marginBottom="16dp"/>
+
+    <LinearLayout
+        android:id="@+id/actionScanBill"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_item_ripple">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:src="@drawable/ic_scan"
+            android:tint="@color/colorPrimary"/>
+
+        <TextView
+            android:layout_marginStart="12dp"
+            android:text="Scan Bill"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/colorOnSurface"/>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/actionReceiveFiles"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_item_ripple">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:src="@drawable/ic_qr_scan"
+            android:tint="@color/colorPrimary" />
+
+        <TextView
+            android:layout_marginStart="12dp"
+            android:text="Receive Files"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/colorOnSurface" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/actionAddDocument"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_item_ripple">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:src="@drawable/ic_document"
+            android:tint="@color/colorPrimary"/>
+
+        <TextView
+            android:layout_marginStart="12dp"
+            android:text="Add Document"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/colorOnSurface"/>
+    </LinearLayout>
+
+</LinearLayout>

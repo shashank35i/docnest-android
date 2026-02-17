@@ -1,0 +1,3 @@
+-dontwarn kotlinx.coroutines.**
+-dontwarn okhttp3.**
+-dontwarn retrofit2.**

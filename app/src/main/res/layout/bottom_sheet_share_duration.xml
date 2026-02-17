@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet"
+    android:paddingBottom="24dp">
+
+    <View
+        android:id="@+id/dragHandle"
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:background="@color/colorDivider"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/tvShareTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/title_share_duration"
+        android:textColor="@color/colorTextPrimary"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"
+        android:layout_marginStart="24dp"
+        app:layout_constraintTop_toBottomOf="@+id/dragHandle"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <TextView
+        android:id="@+id/tvShareSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/subtitle_share_duration"
+        android:textColor="@color/colorTextSecondary"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="24dp"
+        app:layout_constraintTop_toBottomOf="@+id/tvShareTitle"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <RadioGroup
+        android:id="@+id/rgDuration"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:paddingHorizontal="16dp"
+        app:layout_constraintTop_toBottomOf="@+id/tvShareSubtitle">
+
+        <RadioButton
+            android:id="@+id/rbOneHour"
+            style="@style/Widget.Material3.CompoundButton.RadioButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/duration_1_hour"
+            android:textSize="16sp"
+            android:paddingStart="12dp"
+            android:layout_marginBottom="8dp"
+            android:drawableStart="@drawable/ic_time_24"
+            android:drawablePadding="16dp"
+            android:drawableTint="@color/icon_tint_dark"/>
+
+        <RadioButton
+            android:id="@+id/rbOneDay"
+            style="@style/Widget.Material3.CompoundButton.RadioButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/duration_1_day"
+            android:textSize="16sp"
+            android:paddingStart="12dp"
+            android:layout_marginBottom="8dp"
+            android:drawableStart="@drawable/ic_time_24"
+            android:drawablePadding="16dp"
+            android:drawableTint="@color/icon_tint_dark"/>
+
+        <RadioButton
+            android:id="@+id/rbOneWeek"
+            style="@style/Widget.Material3.CompoundButton.RadioButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/duration_1_week"
+            android:textSize="16sp"
+            android:paddingStart="12dp"
+            android:layout_marginBottom="8dp"
+            android:drawableStart="@drawable/ic_time_24"
+            android:drawablePadding="16dp"
+            android:drawableTint="@color/icon_tint_dark"/>
+
+        <RadioButton
+            android:id="@+id/rbNever"
+            style="@style/Widget.Material3.CompoundButton.RadioButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/duration_never"
+            android:textSize="16sp"
+            android:paddingStart="12dp"
+            android:drawableStart="@drawable/ic_time_24"
+            android:drawablePadding="16dp"
+            android:drawableTint="@color/icon_tint_dark"
+            android:checked="true"/>
+    </RadioGroup>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="24dp"
+        android:layout_marginTop="32dp"
+        app:layout_constraintTop_toBottomOf="@+id/rgDuration">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCancelShare"
+            style="@style/Widget.DocNest.Button.Text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/btn_cancel"
+            android:textColor="@color/colorTextSecondary"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnConfirmShare"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/btn_share"
+            android:layout_marginStart="16dp"
+            app:cornerRadius="8dp"/>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

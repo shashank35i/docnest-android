@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/sectionExpiringRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvExpiringTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Expiring Soon"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorOnSurface"/>
+
+        <!-- REQUIRED ID -->
+        <TextView
+            android:id="@+id/tvViewAllExpiring"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View All  ›"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimary"/>
+    </LinearLayout>
+
+    <!-- ✅ Empty State (DEFAULT VISIBLE) -->
+    <LinearLayout
+        android:id="@+id/emptyExpiring"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="vertical"
+        android:padding="14dp"
+        android:gravity="center"
+        android:background="@drawable/bg_home_empty_soft">
+
+        <ImageView
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:src="@drawable/ic_notifications_active"
+            app:tint="@color/colorOnSurfaceVariant" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="No expiries soon"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorOnSurface"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:text="Scan bills to automatically track warranty expiry reminders."
+            android:textSize="12sp"
+            android:textColor="@color/colorOnSurfaceVariant"/>
+    </LinearLayout>
+
+    <!-- ✅ List container (HIDDEN until you have data) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvExpiring"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:visibility="gone"
+        android:overScrollMode="never"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
+
+</LinearLayout>
